@@ -1,0 +1,5 @@
+{
+  "name": "TurnKey",
+  "description": "A comprehensive service request management application for Employers and Employees. Features role-based access, task management, analytics, and billing.",
+  "requestFramePermissions": []
+}
